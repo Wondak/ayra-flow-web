@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayra Flow — Mindful breathing micro-experience</title>
+  <meta name="description" content="Ayra Flow is a mindful breathing app. No accounts, no trackers, no notifications. Just breathe." />
+  <meta name="theme-color" content="#0A0A0F" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ayra Flow" />
+  <meta property="og:description" content="A mindful breathing micro-experience." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root {
+      --bg-base: #0A0A0F;
+      --bg-elevated: #14141B;
+      --text-primary: #E8E8EE;
+      --text-secondary: #9999A8;
+      --text-tertiary: #5C5C6E;
+      --accent: #7EB8D4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background: var(--bg-base);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      letter-spacing: -0.01em;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 24px;
+      text-align: center;
+    }
+
+    .logo {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 32px;
+      opacity: 0.9;
+    }
+
+    h1 {
+      font-size: 42px;
+      font-weight: 200;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .tagline {
+      color: var(--text-secondary);
+      font-size: 16px;
+      max-width: 480px;
+      margin-bottom: 48px;
+    }
+
+    .description {
+      color: var(--text-secondary);
+      max-width: 540px;
+      font-size: 15px;
+      margin-bottom: 48px;
+    }
+
+    .description strong { color: var(--text-primary); font-weight: 500; }
+
+    .actions {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .actions a {
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 15px;
+      padding: 10px 20px;
+      border: 1px solid var(--text-tertiary);
+      border-radius: 6px;
+      transition: border-color 200ms ease, color 200ms ease;
+    }
+
+    .actions a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .actions a.secondary {
+      border-color: transparent;
+      color: var(--text-secondary);
+    }
+
+    .actions a.secondary:hover {
+      color: var(--text-primary);
+    }
+
+    footer {
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--text-tertiary);
+      font-size: 13px;
+    }
+
+    footer a {
+      color: var(--text-tertiary);
+      text-decoration: none;
+      transition: color 200ms ease;
+    }
+
+    footer a:hover { color: var(--text-secondary); }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- Logo: tres anillos concéntricos + punto central -->
+    <svg class="logo" viewBox="0 0 100 100" fill="none" stroke="#E8E8EE" stroke-opacity="0.9">
+      <circle cx="50" cy="50" r="46" stroke-width="3.5" stroke-opacity="0.35" />
+      <circle cx="50" cy="50" r="31" stroke-width="4" stroke-opacity="0.65" />
+      <circle cx="50" cy="50" r="16" stroke-width="4.5" />
+      <circle cx="50" cy="50" r="6" fill="#E8E8EE" stroke="none" />
+    </svg>
+
+    <h1>Ayra Flow</h1>
+    <p class="tagline">A mindful breathing micro-experience.</p>
+
+    <p class="description">
+      Before your mind processes what is happening, your body has already started to calm down.
+      <br /><br />
+      <strong>No accounts. No trackers. No notifications.</strong>
+      Just breathe — for 3, 5 or 10 minutes — and close the app.
+    </p>
+
+    <div class="actions">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://play.google.com/store/apps/details?id=com.ayraflow.app" class="secondary">Get on Google Play</a>
+    </div>
+  </main>
+
+  <footer>
+    Ayra Flow &middot; Free, with optional support via <a href="https://ko-fi.com/" target="_blank" rel="noopener">Ko-fi</a>
+  </footer>
+</body>
+</html>
